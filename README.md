@@ -67,16 +67,6 @@ Rust, Axum, Tokio, SQLx, PostgreSQL, Docker, Compose, kind, kubectl, Kustomize, 
 
 Start with one application repository, including `deploy/` GitOps manifests. Once the workflow is understood, the manifests may move to `rust-job-platform-gitops`. Splitting repositories is optional; it is not a prerequisite for learning GitOps.
 
-## Start here
-
-1. Read the [project overview](docs/project-overview.md).
-2. Follow the [Spec Kit and Copilot guide](docs/specify-guide.md).
-3. Adopt the [project constitution](docs/constitution-input.md) once.
-4. Generate the managed specification for feature 001 from its reviewed input, then implement only that feature.
-5. Repeat the feature workflow after each verified merge.
-
-There is no application quickstart yet. Add verified run commands as features land. Do not copy planned commands into a working quickstart before they have been exercised.
-
 ## Cost model
 
 Run Kubernetes locally and use public GitHub repositories with standard hosted Actions runners. GHCR holds container images. These choices target zero additional hosting or software subscription cost; electricity, internet, hardware, and any paid Copilot usage are separate. Actions artifact/cache allowances still apply. Copilot is optional and its account limits must be checked separately.
